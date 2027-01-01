@@ -1,5 +1,7 @@
 # Sonavia
 
+**[⬇️ Descargar Sonavia 0.4 (APK)](https://github.com/sotlyaeli-cell/Motor-omega-/releases/download/V0.4/Sonavia.0.4.apk)**
+
 **La vía del sonido.**
 
 > Sonavia es una app Android de música con identidad neón propia y un motor único que elige, aprende y recuerda qué camino entrega cada canción completa. Busca, reproduce, arma radio y biblioteca, descarga para escuchar sin red y muestra un diagnóstico honesto de la rama que devolvió el audio.
