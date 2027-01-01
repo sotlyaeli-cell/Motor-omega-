@@ -1,0 +1,17 @@
+Dependencias de terceros
+=========================
+
+AndroidX Media3 / ExoPlayer 1.11.1
+  Copyright The Android Open Source Project
+  Licencia: Apache License, Version 2.0
+  https://github.com/androidx/media
+  Se usa como dependencia binaria (media3-exoplayer, media3-exoplayer-hls);
+  no se incluye su código fuente en este repositorio. Apache-2.0 es
+  compatible con GPL-3.0 y con MIT.
+
+Android Gradle Plugin 9.5.3 (solo compilación)
+  Licencia: Apache License, Version 2.0
+
+Todo el código fuente incluido en motor/ y sonavia/ es código propio del
+proyecto, salvo lo indicado arriba. No se incluye código de reproductores
+de terceros ni perfiles/recetas extraídas de ellos.

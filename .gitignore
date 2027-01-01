@@ -1,0 +1,16 @@
+# Nunca versionar: firmas, secretos ni salidas de compilación
+*.keystore
+*.jks
+keystore/
+keystore.properties
+local.properties
+*.apk
+*.aab
+build/
+.gradle/
+*/build/
+# Perfiles/recetas con código de reproductor de terceros: nunca publicar
+cazador_n_transform.js
+*player*profile*
+.env
+*.env

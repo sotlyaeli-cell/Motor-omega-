@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Sonavia" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#07030F</item>
+        <item name="android:statusBarColor">#07030F</item>
+        <item name="android:navigationBarColor">#0B0618</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#A855F7</item>
+    </style>
+</resources>
